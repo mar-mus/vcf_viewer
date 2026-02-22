@@ -1,0 +1,24 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Jan Kowalski
+N:Kowalski;Jan;;;
+ORG:Example Corp
+TITLE:Software Engineer
+EMAIL;TYPE=INTERNET,WORK:jan.kowalski@example.com
+TEL;TYPE=CELL:+48 123 456 789
+ADR;TYPE=WORK:;;ul. Marszałkowska 1;Warszawa;;00-001;Poland
+NOTE:Testowy kontakt do przeglądarki VCF.
+URL:https://example.com
+END:VCARD
+
+BEGIN:VCARD
+VERSION:3.0
+FN:Anna Nowak
+N:Nowak;Anna;;;
+ORG:Design Studio
+TITLE:Graphic Designer
+EMAIL;TYPE=INTERNET,HOME:anna.nowak@website.pl
+TEL;TYPE=HOME:+48 987 654 321
+ADR;TYPE=HOME:;;Rynek Główny 1;Kraków;;31-042;Poland
+NOTE:Kolejny kontakt testowy.
+END:VCARD

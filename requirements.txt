@@ -1,0 +1,4 @@
+streamlit
+vobject
+pandas
+geopy
