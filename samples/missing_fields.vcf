@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Tylko Notatka
+NOTE:Ten kontakt ma tylko notatkę i nic więcej.
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Bez Telefonu i Emaila
+ADR:;;ul. Wiejska 1;Warszawa;;00-001;Polska
+END:VCARD

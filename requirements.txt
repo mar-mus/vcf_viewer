@@ -2,3 +2,4 @@ streamlit
 vobject
 pandas
 geopy
+fpdf2
